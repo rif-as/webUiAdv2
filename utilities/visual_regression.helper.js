@@ -118,7 +118,7 @@ class VisualRegressionHelper {
 
       return {
         hasBaseline: true,
-        match: matchPercentage >= 80,
+        match: matchPercentage >= 90,
         matchPercentage: parseFloat(matchPercentage.toFixed(2)),
         diffPath: diffPath,
         message: numDiffPixels === 0 ? 'Images are identical' : `Found ${numDiffPixels} different pixels`
